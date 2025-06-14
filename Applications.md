@@ -69,6 +69,12 @@ Timekeeping in Scalar Soul uses a sidereal year of 360 days plus a drift phase (
 * Avoids leap days by embracing drift as a harmonic correction
 * Offers symbolic “zero-hour” event marker: 4:00 AM, August 5
 
+ ##  6. ORION-Ψ
+  ORION-Ψ is a prototype Scalar AI agent designed to interpret climate data through sidereal time, spiral drift, and harmonic thresholds.  
+  By combining HBT-based calendars, Betelgeuse-aligned interventions, and 441 Hz infrasound modulation, the system offers a novel approach to forecasting and entraining ecological patterns, not through control, but through resonance. 
+- [ORION_Psi.md](./ORION_Psi.md):  
+  This document outlines its architecture, workflow, and ethical design.
+
 **Documents:**
 
 * [`[HBT_Model.md](https://github.com/RitaKumuryan/scalar-soul/blob/main/docs/HBT_Model.md)`](https://github.com/RitaKumuryan/scalar-soul/blob/main/docs/HBT_Model.md)
